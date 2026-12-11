@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Invitation</title>
+<style>
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #fff5ed;
+  color: #713b32;
+  text-align: center;
+}
+.card {
+  margin: 30px auto;
+  padding: 35px 20px;
+  max-width: 600px;
+  border: 3px double #b78b42;
+  background: #fffaf3;
+}
+h1 { color: #a52a40; font-size: 38px; }
+h2 { color: #b78b42; }
+button {
+  padding: 13px 25px;
+  background: #8d263d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <h2>Wedding Invitation</h2>
+  <p>With the blessings of our families</p>
+  <h1>Manas ❤️ Liza</h1>
+  <p>Request the pleasure of your company</p>
+  <h2>On Our Wedding</h2>
+  <p>Wedding Date: Add Date Here</p>
+  <p>Venue: Odisha, India</p>
+  <p>We look forward to celebrating with you!</p>
+  <button onclick="alert('Thank you! We look forward to seeing you.')">
+    RSVP
+  </button>
+</div>
+</body>
+</html>
