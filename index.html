@@ -1,468 +1,300 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="or">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#741d25">
+<title>Manas & Liza | ଶୁଭ ବିବାହ</title>
 
-<title>Manas & Liza | Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Oriya:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --red: #741d25;
-  --dark-red: #4d101b;
-  --gold: #c69b48;
-  --cream: #fff8e9;
-  --text: #59352a;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
-  color: var(--text);
-  background: var(--cream);
-}
-
-.hero {
-  min-height: 100vh;
-  padding: 35px 18px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background: #f8eedc;
+  color: #54201d;
+  font-family: 'Noto Serif Oriya', serif;
   text-align: center;
-  background:
-    radial-gradient(ellipse at center, #fff9e9 0%, #f6e4c6 75%, #e9c98e 100%);
 }
 
-.invitation {
-  width: 100%;
-  max-width: 760px;
-  padding: 45px 24px;
-  border: 5px double var(--gold);
-  outline: 1px solid var(--red);
-  outline-offset: 7px;
-  position: relative;
+.page {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 15px;
+}
+
+.card {
+  background: #fff9eb;
+  border: 5px double #a77a35;
+  outline: 1px solid #a77a35;
+  outline-offset: 5px;
+  padding: 40px 20px;
+  box-shadow: 0 8px 30px #6b351d20;
 }
 
 .ornament {
-  font-size: 35px;
-  color: var(--red);
-  margin-bottom: 12px;
+  color: #a52c26;
+  font-size: 30px;
+  letter-spacing: 12px;
 }
 
-.small-title {
-  color: var(--gold);
+.small {
+  color: #9b713d;
   letter-spacing: 4px;
-  text-transform: uppercase;
-  font-size: 13px;
+  font-size: 12px;
 }
 
 h1 {
-  color: var(--red);
-  font-size: clamp(40px, 8vw, 70px);
-  margin: 20px 0;
-  font-weight: normal;
+  color: #8b2525;
+  font-size: 42px;
+  margin: 15px 0;
 }
+
+.names {
+  font-size: clamp(35px, 7vw, 58px);
+  color: #791f20;
+  font-weight: bold;
+  margin: 25px 0;
+}
+
+.names span { color: #bd8a36; }
 
 h2 {
-  color: var(--red);
+  color: #8b2525;
+  margin-top: 35px;
 }
 
-.heart {
-  color: #b32c3b;
-}
-
-.subtitle {
-  font-size: 18px;
-  line-height: 1.8;
+p {
+  line-height: 1.9;
 }
 
 .gold-line {
-  width: 110px;
+  width: 100px;
   height: 2px;
-  background: var(--gold);
-  margin: 25px auto;
+  background: #b58a42;
+  margin: 20px auto;
 }
 
-.date {
-  color: var(--red);
-  font-size: 25px;
+.section {
+  margin-top: 25px;
+  padding: 25px 15px;
+  background: #f4e6cb;
+  border: 1px solid #d3b77e;
+  border-radius: 12px;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 25px;
+  margin: 10px;
+  background: #852727;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
   font-weight: bold;
-  margin: 22px 0 10px;
 }
 
-.location {
-  font-size: 17px;
-  line-height: 1.8;
-}
-
-section {
-  padding: 65px 20px;
-  text-align: center;
-}
-
-.section-title {
-  font-size: 30px;
-  color: var(--red);
-  margin-bottom: 15px;
-}
-
-.section-subtitle {
-  color: #86664d;
-  line-height: 1.7;
+.button:hover {
+  background: #a34430;
 }
 
 .countdown {
   display: flex;
   justify-content: center;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
-  margin-top: 30px;
+  margin: 25px 0;
 }
 
-.time-box {
-  background: var(--red);
-  color: white;
-  min-width: 80px;
-  padding: 20px 12px;
+.time {
+  background: #842626;
+  color: #fff1d4;
+  padding: 15px;
+  min-width: 75px;
   border-radius: 8px;
-  box-shadow: 0 5px 15px #741d2520;
 }
 
-.time-box span {
+.time strong {
   display: block;
-  font-size: 30px;
-  color: #f4d28b;
-}
-
-.time-box small {
-  font-size: 12px;
-  letter-spacing: 1px;
-}
-
-.details {
-  background: #f3e5c9;
-}
-
-.detail-card {
-  max-width: 550px;
-  margin: 25px auto;
-  background: #fffaf0;
-  padding: 30px 20px;
-  border: 1px solid var(--gold);
-  border-radius: 10px;
-  line-height: 1.9;
-}
-
-.detail-card h3 {
-  color: var(--red);
-  font-size: 23px;
-}
-
-.button {
-  display: inline-block;
-  text-decoration: none;
-  background: var(--red);
-  color: white;
-  padding: 14px 24px;
-  border-radius: 5px;
-  margin: 10px 5px;
-  border: none;
-  font-size: 15px;
-  font-family: inherit;
-  cursor: pointer;
-}
-
-.button:hover {
-  background: var(--dark-red);
-}
-
-.rsvp {
-  background: #fff8e9;
+  font-size: 25px;
 }
 
 footer {
-  background: var(--dark-red);
-  color: #f7dfaa;
-  padding: 35px 20px;
-  text-align: center;
-  line-height: 1.8;
+  background: #67201e;
+  color: #fff0d5;
+  padding: 35px 15px;
+  margin-top: 30px;
 }
 
-footer h2 {
-  color: #f7dfaa;
-}
-
-.fade-in {
-  animation: appear 1.2s ease both;
-}
-
-@keyframes appear {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@media(max-width: 480px) {
-  .invitation {
-    padding: 35px 15px;
-  }
-  section {
-    padding: 50px 15px;
-  }
+@media(max-width:500px) {
+  .card { padding: 25px 12px; }
+  h1 { font-size: 32px; }
 }
 </style>
 </head>
 
 <body>
 
-<!-- MAIN INVITATION -->
-<header class="hero">
-  <div class="invitation fade-in">
+<div class="page">
+<div class="card">
 
-    <div class="ornament">❀ ॐ ❀</div>
+<div class="ornament">❀ ଓଁ ❀</div>
 
-    <p class="small-title">With the blessings of our families</p>
+<p class="small">WITH THE BLESSINGS OF OUR FAMILIES</p>
 
-    <h2>॥ ଶୁଭ ବିବାହ ॥</h2>
+<h1>ଶୁଭ ବିବାହ</h1>
 
-    <div class="gold-line"></div>
+<div class="gold-line"></div>
 
-    <p class="subtitle">
-      Two hearts, one beautiful journey.<br>
-      We request the pleasure of your presence
-      as we begin our new chapter together.
-    </p>
+<p>
+ଆମ ପରିବାରର ସ୍ନେହ ଓ ଶୁଭେଚ୍ଛା ସହିତ
+<br>
+ଆପଣଙ୍କୁ ସାଦର ନିମନ୍ତ୍ରଣ ।
+</p>
 
-    <h1>
-      Manas <span class="heart">♥</span> Liza
-    </h1>
+<p>
+Two hearts, one beautiful journey.
+<br>
+We invite you to celebrate our wedding.
+</p>
 
-    <div class="gold-line"></div>
+<div class="ornament">❀ ♥ ❀</div>
 
-    <p class="small-title">Wedding Celebration</p>
+<div class="names">
+ମାନସ <span>♥</span> ଲିଜା
+</div>
 
-    <div class="date">31 March 2027</div>
+<p class="small">WEDDING CELEBRATION</p>
 
-    <p class="location">
-      Amarabatipur<br>
-      Cuttack, Odisha
-    </p>
+<div class="gold-line"></div>
 
-    <p class="subtitle">
-      Your presence will make our celebration special.
-    </p>
+<h2>୩୧ ମାର୍ଚ୍ଚ ୨୦୨୭</h2>
 
-    <a href="#countdown" class="button">
-      Wedding Countdown
-    </a>
+<p>
+ବୁଧବାର
+<br>
+Wednesday, 31 March 2027
+</p>
 
-  </div>
-</header>
+<h2>ଆପଣଙ୍କୁ ହାର୍ଦ୍ଦିକ ନିମନ୍ତ୍ରଣ</h2>
 
-<!-- COUNTDOWN -->
-<section id="countdown">
-  <h2 class="section-title">The Big Day Is Coming!</h2>
-  <p class="section-subtitle">
-    Counting down to our special day ❤️
-  </p>
+<p>
+ଆମ ଜୀବନର ଏହି ସୁନ୍ଦର ମୁହୂର୍ତ୍ତରେ
+<br>
+ଆପଣଙ୍କ ଉପସ୍ଥିତି ଆମ ପାଇଁ ଅମୂଲ୍ୟ ।
+</p>
 
-  <div class="countdown">
-    <div class="time-box">
-      <span id="days">00</span>
-      <small>DAYS</small>
-    </div>
+<div class="section">
 
-    <div class="time-box">
-      <span id="hours">00</span>
-      <small>HOURS</small>
-    </div>
+<div class="ornament">❀</div>
 
-    <div class="time-box">
-      <span id="minutes">00</span>
-      <small>MINUTES</small>
-    </div>
+<h2>ବିବାହ ସମାରୋହ</h2>
 
-    <div class="time-box">
-      <span id="seconds">00</span>
-      <small>SECONDS</small>
-    </div>
-  </div>
-  <p id="countdown-message"></p>
-</section>
+<p><b>ବର ଓ କନ୍ୟା</b></p>
+<p>ମାନସ ଓ ଲିଜା</p>
 
-<!-- WEDDING DETAILS -->
-<section class="details">
-  <h2 class="section-title">Wedding Details</h2>
+<p><b>ତାରିଖ</b></p>
+<p>୩୧ ମାର୍ଚ୍ଚ ୨୦୨୭</p>
 
-  <div class="detail-card">
-    <div class="ornament">🌺</div>
-    <h3>Wedding Ceremony</h3>
+<p><b>ବିବାହ ସ୍ଥାନ</b></p>
+<p>
+ଅମରାବତୀପୁର
+<br>
+କଟକ, ଓଡ଼ିଶା, ଭାରତ
+</p>
 
-    <p>
-      <strong>Bride & Groom</strong><br>
-      Manas & Liza
-    </p>
+<a class="button"
+href="https://www.google.com/maps/search/?api=1&query=Amarabatipur+Cuttack+Odisha">
+ଦିଗଦର୍ଶନ ପାଆନ୍ତୁ
+</a>
 
-    <p>
-      <strong>Date</strong><br>
-      Wednesday, 31 March 2027
-    </p>
+</div>
 
-    <p>
-      <strong>Venue</strong><br>
-      Amarabatipur,<br>
-      Cuttack, Odisha, India
-    </p>
+<div class="section">
 
-    <p>
-      Ceremony timings and further details
-      will be shared soon.
-    </p>
+<h2>ଆଉ କିଛି ଦିନ ବାକି!</h2>
+<p>Counting down to our special day ❤️</p>
 
-    <a class="button"
-       href="https://www.google.com/maps/search/?api=1&query=Amarabatipur%2C+Cuttack%2C+Odisha%2C+India"
-       target="_blank" rel="noopener">
-       Get Directions
-    </a>
-  </div>
-</section>
+<div class="countdown">
+  <div class="time"><strong id="days">0</strong>Days</div>
+  <div class="time"><strong id="hours">0</strong>Hours</div>
+  <div class="time"><strong id="minutes">0</strong>Minutes</div>
+  <div class="time"><strong id="seconds">0</strong>Seconds</div>
+</div>
 
-<!-- RSVP -->
-<section class="rsvp">
-  <h2 class="section-title">Join Our Celebration</h2>
+</div>
 
-  <p class="section-subtitle">
-    We would love to celebrate this beautiful occasion
-    with you and your family.
-  </p>
+<div class="section">
+<h2>ଆମ ଖୁସିରେ ସାମିଲ ହୁଅନ୍ତୁ</h2>
 
-  <a class="button"
-     id="rsvp-button"
-     href="#"
-     target="_blank"
-     rel="noopener">
-     Confirm Your Presence on WhatsApp
-  </a>
+<p>
+ଆପଣ ଓ ଆପଣଙ୍କ ପରିବାରକୁ
+<br>
+ସାଦର ନିମନ୍ତ୍ରଣ ।
+</p>
 
-  <br>
+<a class="button"
+href="https://wa.me/?text=You%20are%20invited%20to%20Manas%20and%20Liza%27s%20wedding%20on%2031%20March%202027%20at%20Amarabatipur%2C%20Cuttack%2C%20Odisha.">
+WhatsApp ରେ ଉତ୍ତର ଦିଅନ୍ତୁ
+</a>
 
-  <button class="button" onclick="shareInvitation()">
-    Share Invitation
-  </button>
-</section>
+<br>
 
-<!-- FOOTER -->
+<button class="button" onclick="shareInvitation()">
+Share Invitation
+</button>
+
+</div>
+
+</div>
+</div>
+
 <footer>
-  <div class="ornament">❀ ♥ ❀</div>
-  <h2>Manas & Liza</h2>
-  <p>
-    A new beginning, a lifetime of togetherness.
-  </p>
-  <p>31.03.2027</p>
-  <p>Made with love ❤️</p>
+<div class="ornament">❀ ♥ ❀</div>
+<h2 style="color:#fff0d5">ମାନସ ଓ ଲିଜା</h2>
+<p>ଏକ ନୂଆ ଜୀବନର ଶୁଭାରମ୍ଭ</p>
+<p>A new beginning, a lifetime of togetherness.</p>
 </footer>
 
 <script>
-
-// WEDDING COUNTDOWN
-const weddingDate = new Date(
-  "2027-03-31T00:00:00+05:30"
-).getTime();
+const weddingDate = new Date("2027-03-31T00:00:00+05:30");
 
 function updateCountdown() {
+  const now = new Date();
+  let diff = weddingDate - now;
 
-  const now = Date.now();
-  const distance = weddingDate - now;
+  if (diff < 0) diff = 0;
 
-  if (distance < 0) {
-    ["days", "hours", "minutes", "seconds"]
-      .forEach(id => {
-        document.getElementById(id).textContent = "00";
-      });
+  document.getElementById("days").textContent =
+    Math.floor(diff / 86400000);
 
-    document.getElementById("countdown-message")
-      .textContent = "The wedding day has arrived! ❤️";
-    return;
-  }
+  document.getElementById("hours").textContent =
+    Math.floor((diff % 86400000) / 3600000);
 
-  const days = Math.floor(
-    distance / (1000 * 60 * 60 * 24)
-  );
+  document.getElementById("minutes").textContent =
+    Math.floor((diff % 3600000) / 60000);
 
-  const hours = Math.floor(
-    (distance / (1000 * 60 * 60)) % 24
-  );
-
-  const minutes = Math.floor(
-    (distance / (1000 * 60)) % 60
-  );
-
-  const seconds = Math.floor(
-    (distance / 1000) % 60
-  );
-
-  document.getElementById("days").textContent = days;
-  document.getElementById("hours").textContent = hours;
-  document.getElementById("minutes").textContent = minutes;
-  document.getElementById("seconds").textContent = seconds;
+  document.getElementById("seconds").textContent =
+    Math.floor((diff % 60000) / 1000);
 }
 
-updateCountdown();
 setInterval(updateCountdown, 1000);
+updateCountdown();
 
-
-// WHATSAPP RSVP
-const message =
-  "Hello! I would love to attend the wedding of Manas and Liza on 31 March 2027. Congratulations!";
-
-document.getElementById("rsvp-button").href =
-  "https://wa.me/?text=" + encodeURIComponent(message);
-
-
-// SHARE INVITATION
-async function shareInvitation() {
-
-  const shareData = {
-    title: "Manas & Liza Wedding Invitation",
-    text: "You are invited to celebrate the wedding of Manas and Liza on 31 March 2027!",
-    url: window.location.href
-  };
-
+function shareInvitation() {
   if (navigator.share) {
-    try {
-      await navigator.share(shareData);
-    } catch (error) {
-      console.log("Sharing cancelled");
-    }
-  } else if (navigator.clipboard) {
-    try {
-      await navigator.clipboard.writeText(
-        shareData.text + " " + shareData.url
-      );
-      alert("Invitation link copied!");
-    } catch (error) {
-      alert("Please copy the website link from your browser.");
-    }
+    navigator.share({
+      title: "Manas & Liza Wedding",
+      text: "You are invited to our wedding!",
+      url: window.location.href
+    });
   } else {
-    alert("Website link: " + window.location.href);
+    navigator.clipboard.writeText(window.location.href);
+    alert("Invitation link copied!");
   }
 }
-
 </script>
 
 </body>
